@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Full-Stack Software Engineer Portfolio — Projects, Skills, and Contact"
+    />
+    <title>Portfolio | Full-Stack Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Navbar -->
+    <header class="site-header" id="site-header">
+      <nav class="nav container" aria-label="Primary Navigation">
+        <a href="#hero" class="nav__brand" id="nav-brand">
+          <img src="/assets/favicon.svg" alt="" class="nav__logo" width="28" height="28" />
+          <span class="nav__brand-text">Portfolio</span>
+        </a>
+
+        <div class="nav__actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            aria-pressed="false"
+            title="Toggle dark/light theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="nav__toggle"
+            id="nav-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="nav__hamburger"></span>
+          </button>
+        </div>
+
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Global API Error Banner (hidden unless initial load fails) -->
+      <div id="global-alert" class="global-alert container" role="alert" hidden></div>
+
+      <!-- Hero Section -->
+      <section id="hero" class="hero section">
+        <div class="container hero__grid">
+          <div class="hero__content" id="hero-content">
+            <!-- Skeleton Loader -->
+            <div class="skeleton-group" aria-hidden="true">
+              <div class="skeleton skeleton--pill"></div>
+              <div class="skeleton skeleton--title"></div>
+              <div class="skeleton skeleton--subtitle"></div>
+              <div class="skeleton skeleton--buttons"></div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__card">
+              <img
+                src="/assets/avatar.svg"
+                alt="Developer illustration"
+                class="hero__avatar"
+                width="260"
+                height="260"
+              />
+              <div class="hero__meta" id="hero-meta">
+                <span class="skeleton skeleton--line"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__eyebrow">01 / About</span>
+            <h2 class="section__title">Engineering with clarity &amp; purpose</h2>
+          </div>
+          <div class="about__body" id="about-body">
+            <div class="skeleton-group" aria-hidden="true">
+              <div class="skeleton skeleton--line"></div>
+              <div class="skeleton skeleton--line"></div>
+              <div class="skeleton skeleton--line skeleton--short"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills section">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__eyebrow">02 / Capabilities</span>
+            <h2 class="section__title">Technical Skills</h2>
+            <p class="section__subtitle">
+              Core technologies and tools I use to build scalable backend services and responsive web interfaces.
+            </p>
+          </div>
+
+          <div class="skills__tabs" id="skills-tabs" role="tablist" aria-label="Skill categories">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-skill-category="All">
+              All
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-category="Frontend">
+              Frontend
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-category="Backend">
+              Backend
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-category="Database">
+              Database
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-category="Tools">
+              Tools
+            </button>
+          </div>
+
+          <div class="skills__grid" id="skills-grid">
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <span class="section__eyebrow">03 / Work</span>
+            <h2 class="section__title">Featured Projects</h2>
+            <p class="section__subtitle">
+              Selected applications, APIs, and developer tools. Filter by domain below.
+            </p>
+          </div>
+
+          <div class="projects__filters" id="projects-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-project-category="all">
+              All
+            </button>
+          </div>
+
+          <div class="projects__grid" id="projects-grid">
+            <div class="skeleton-card skeleton-card--tall" aria-hidden="true"></div>
+            <div class="skeleton-card skeleton-card--tall" aria-hidden="true"></div>
+            <div class="skeleton-card skeleton-card--tall" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact section">
+        <div class="container contact__grid">
+          <div class="contact__info">
+            <div class="section__header">
+              <span class="section__eyebrow">04 / Get in touch</span>
+              <h2 class="section__title">Let’s build something together</h2>
+              <p class="section__subtitle">
+                Have a project in mind, a role to discuss, or just want to say hello? Send a message and I’ll respond promptly.
+              </p>
+            </div>
+
+            <ul class="contact__details" id="contact-details">
+              <!-- Hydrated from Profile -->
+            </ul>
+          </div>
+
+          <div class="contact__form-wrap">
+            <div
+              id="contact-toast"
+              class="toast"
+              role="status"
+              aria-live="polite"
+              hidden
+            ></div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Jane Doe"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                  maxlength="100"
+                />
+                <span class="form-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="jane@example.com"
+                  autocomplete="email"
+                  required
+                  maxlength="150"
+                />
+                <span class="form-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="Project inquiry / Collaboration"
+                  required
+                  minlength="3"
+                  maxlength="150"
+                />
+                <span class="form-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-input form-textarea"
+                  rows="5"
+                  placeholder="Tell me about your project, timeline, or question..."
+                  required
+                  minlength="10"
+                  maxlength="3000"
+                ></textarea>
+                <span class="form-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="contact-submit">
+                <span class="btn__text">Send Message</span>
+                <span class="btn__spinner" aria-hidden="true"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p class="footer__copy" id="footer-copy">
+          &copy; <span id="footer-year"></span> Portfolio. Built with Express, MongoDB &amp; Vanilla JS.
+        </p>
+        <div class="footer__links" id="footer-links"></div>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
